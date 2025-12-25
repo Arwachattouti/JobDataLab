@@ -1,0 +1,18 @@
+{
+  "date": "20251225_083641",
+  "model": "SBERT (all-MiniLM-L6-v2) + HDBSCAN",
+  "total_offers": 251,
+  "n_clusters": 3,
+  "n_noise": 227,
+  "domains": [
+    "Transport / Logistique",
+    "RH / Administratif",
+    "Commerce / Vente",
+    "IT / Data",
+    "Autre",
+    "Finance / Comptabilité",
+    "Agroalimentaire",
+    "BTP / Construction",
+    "Santé"
+  ]
+}

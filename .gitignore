@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+.env
+venv/
+*.csv
+*.parquet

@@ -1,0 +1,23 @@
+{
+  "date_execution": "2025-12-25 12:02:18",
+  "offres_initiales": 47,
+  "offres_finales": 42,
+  "offres_supprimees": 5,
+  "domaines": {
+    "Commerce / Vente": 14,
+    "Transport / Logistique": 13,
+    "IT / Data": 4,
+    "Finance / Comptabilité": 4,
+    "RH / Administratif": 3,
+    "Agroalimentaire": 2,
+    "BTP / Construction": 2
+  },
+  "localisation": {
+    "Présentiel": 42
+  },
+  "mode_travail": {
+    "Non spécifié": 23,
+    "Télétravail": 15,
+    "Sur site": 4
+  }
+}

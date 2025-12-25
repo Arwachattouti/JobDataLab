@@ -1,0 +1,35 @@
+{
+  "scraper": {
+    "keywords": [
+      "Développeur Java",
+      "Python",
+      "Data Analyst",
+      "Développeur Full Stack"
+    ],
+    "locations": [
+      "Paris",
+      "Lyon",
+      "Marseille",
+      "Toulouse",
+      "Remote"
+    ],
+    "max_pages": 2,
+    "max_offers": 30,
+    "headless": true,
+    "delay": 2
+  },
+  "etl": {
+    "clean_text": true,
+    "extract_technologies": true,
+    "normalize_salaries": true
+  },
+  "clustering": {
+    "n_clusters": "auto",
+    "random_state": 42,
+    "use_advanced_features": true
+  },
+  "dashboard": {
+    "port": 8050,
+    "debug": false
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "keywords": [],
+  "locations": ["France"],
+  "max_pages": 15,
+  "max_offers_per_search": 50,
+  "max_total_offers": 50,
+  "headless": true,
+  "delay": 3,
+  "timeout": 20,
+  "data_dir": "data/raw",
+  "log_file": "logs/scraper.log"
+}

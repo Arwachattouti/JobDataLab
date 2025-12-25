@@ -1,0 +1,32 @@
+# Core
+pandas
+numpy
+# Scraping
+selenium
+webdriver-manager
+requests
+beautifulsoup4
+lxml
+
+# ML
+scikit-learn
+joblib
+
+# Dashboard
+dash
+plotly
+dash-bootstrap-components
+
+# Utilitaires
+python-dotenv
+faker
+tqdm
+
+# Dev
+jupyter
+black
+pytest
+
+sentence-transformers
+hdbscan
+protobuf
